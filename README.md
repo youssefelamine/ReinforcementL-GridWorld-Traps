@@ -35,9 +35,8 @@ This project implements and compares four fundamental reinforcement learning alg
 ## Project Structure
 
 ```
-TP2_GridworldTraps/
+GridworldTraps/
 ├── README.md                 # Original README
-├── README2.md                # This file (with visualizations)
 ├── main_dp.py               # Dynamic Programming entry point
 ├── main_mc.py               # Monte Carlo entry point
 ├── main_sarsa_q.py          # Temporal Difference entry point
